@@ -86,7 +86,7 @@ export default function Hero() {
     <div className="relative bg-gradient-to-br from-blue-600 via-blue-700 to-blue-900 text-white overflow-hidden min-h-screen w-full">
       <div className="absolute inset-0 bg-black opacity-10"></div>
 
-      <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-20 min-h-screen flex items-center">
+      <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 pt-24 sm:pb-12 sm:pt-28 lg:pb-20 lg:pt-32 min-h-screen flex items-center">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center w-full">
           <div className="space-y-6 sm:space-y-8">
             <div className="inline-flex items-center gap-2 bg-yellow-400 text-blue-900 px-3 sm:px-4 py-2 rounded-full font-semibold text-xs sm:text-sm">

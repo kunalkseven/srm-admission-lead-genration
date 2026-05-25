@@ -1,3 +1,4 @@
+import Header from './components/Header';
 import Hero from './components/Hero';
 import Stats from './components/Stats';
 import AboutSRM from './components/AboutSRM';
@@ -14,6 +15,7 @@ import Footer from './components/Footer';
 function App() {
   return (
     <div className="min-h-screen bg-white w-full overflow-x-hidden">
+      <Header />
       <Hero />
       <Stats />
       <AboutSRM />
