@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://srmadmission2026.com/sitemap.xml
+Sitemap: https://www.srmadmissions.in/sitemap.xml

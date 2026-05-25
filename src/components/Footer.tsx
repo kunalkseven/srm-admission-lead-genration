@@ -34,7 +34,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <Mail className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0 mt-0.5" />
-                <span className="text-sm sm:text-base break-all">admissions@srmadmission2026.com</span>
+                <span className="text-sm sm:text-base break-all">admissions@srmadmissions.in</span>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0 mt-0.5" />

@@ -40,7 +40,7 @@
 6. Update website components with new content
 
 ### 2. Update Canonical URL
-- Replace `https://srmadmission2026.com` with your actual domain
+- Replace `https://www.srmadmissions.in` with your actual domain
 - Update in `index.html` line 31
 
 ### 3. Update Social Media Links
